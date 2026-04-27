@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* Container 3D effect */
+.container{
+    perspective:1000px;
+}
+
+/* Card */
+.card{
+    width:320px;
+    padding:40px;
+    border-radius:20px;
+
+    /* Glass + Neumorphism combo */
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        10px 10px 25px rgba(0,0,0,0.5),
+        -10px -10px 25px rgba(255,255,255,0.05);
+
+    transform-style: preserve-3d;
+    transition:0.5s;
+}
+
+.card:hover{
+    transform: rotateY(10deg) rotateX(5deg);
+}
+
+.card h2{
+    text-align:center;
+    color:#fff;
+    margin-bottom:20px;
+}
+
+/* Inputs */
+.inputBox{
+    position:relative;
+    margin-bottom:25px;
+}
+
+.inputBox input{
+    width:100%;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:30px;
+
+    background:#dde2e8;
+    box-shadow:
+        inset 5px 5px 10px #babecc,
+        inset -5px -5px 10px #ffffff;
+}
+
+.inputBox label{
+    position:absolute;
+    top:50%;
+    left:15px;
+    transform:translateY(-50%);
+    color:#555;
+    transition:0.3s;
+}
+
+.inputBox input:focus ~ label,
+.inputBox input:valid ~ label{
+    top:-8px;
+    left:10px;
+    font-size:12px;
+    color:#00c6ff;
+}
+
+/* Options */
+.options{
+    display:flex;
+    justify-content:space-between;
+    color:#fff;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.options a{
+    color:#00c6ff;
+    text-decoration:none;
+}
+
+/* Button */
+.btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+
+    background: linear-gradient(90deg,#00c6ff,#0072ff);
+    color:#fff;
+    font-weight:bold;
+
+    box-shadow:
+        5px 5px 15px rgba(0,0,0,0.5),
+        -5px -5px 15px rgba(255,255,255,0.1);
+
+    transition:0.3s;
+}
+
+.btn:active{
+    box-shadow:
+        inset 5px 5px 10px rgba(0,0,0,0.5),
+        inset -5px -5px 10px rgba(255,255,255,0.1);
+}
+
+/* Register */
+.register{
+    text-align:center;
+    color:#fff;
+    margin-top:15px;
+}
+
+.register span{
+    color:#00c6ff;
+    cursor:pointer;
+}
+
+h1{
+    text-align: center;
+    color: #000000;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    font-size: 35px;
+
+    text-shadow: 
+        0 0 5px #00c6ff,
+        0 0 10px #00c6ff,
+        0 0 20px #0072ff;
+    margin-bottom:  15px;
+    
+}
